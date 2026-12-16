@@ -18,16 +18,24 @@ All four datasets are synthetic practice data, not client records. These case st
 ## Dashboard previews
 
 ### Retail Sales Dashboard
-![Retail sales Excel dashboard](screenshots/retail-sales-summary.jpg)
+[![Retail sales Excel dashboard](screenshots/retail-sales-summary.jpg)](screenshots/retail-sales-summary.jpg?raw=true)
+
+[Inspect source rows](screenshots/retail-sales-data.png?raw=true) · [Download workbook](projects/retail-sales.xlsx?raw=true)
 
 ### Customer Data Cleaning
-![Customer data quality dashboard](screenshots/data-cleaning-summary.jpg)
+[![Customer data quality dashboard](screenshots/data-cleaning-summary.jpg)](screenshots/data-cleaning-summary.jpg?raw=true)
+
+[Inspect source rows](screenshots/data-cleaning-data.png?raw=true) · [Download workbook](projects/data-cleaning.xlsx?raw=true)
 
 ### Employee Payroll & Attendance
-![Employee analytics dashboard](screenshots/employee-analysis-summary.jpg)
+[![Employee analytics dashboard](screenshots/employee-analysis-summary.jpg)](screenshots/employee-analysis-summary.jpg?raw=true)
+
+[Inspect source rows](screenshots/employee-analysis-data.png?raw=true) · [Download workbook](projects/employee-analysis.xlsx?raw=true)
 
 ### Inventory & Stock Analysis
-![Stock analysis dashboard](screenshots/inventory-analysis-summary.jpg)
+[![Stock analysis dashboard](screenshots/inventory-analysis-summary.jpg)](screenshots/inventory-analysis-summary.jpg?raw=true)
+
+[Inspect source rows](screenshots/inventory-analysis-data.png?raw=true) · [Download workbook](projects/inventory-analysis.xlsx?raw=true)
 
 ## Skills demonstrated
 
